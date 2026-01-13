@@ -1,0 +1,16 @@
+/KG/DEMO/
+/KG/test/
+/KG/policy/
+
+# Python cache files
+/KG/__pycache__/
+/KG/*.pyc
+/KG/*.pyo
+
+# OS files
+.DS_Store
+*.DS_Store
+.DS_Store?
+.claude/
+/KG/api.json
+.archive/
